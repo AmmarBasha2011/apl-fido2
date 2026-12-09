@@ -1,20 +1,20 @@
 {
-  "name": "fido2",
-  "package": "fido2",
-  "version": "1.0.0",
-  "title": "مكتبة fido2 — مكتبة fido2 للغة APL للغة APL",
-  "description": "مكتبة fido2 للغة APL. كلمات عربية للغة APL تلف حزمة fido2.",
-  "entry": "fido2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fido2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fido2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fido2"
+ "name": "fido2",
+ "package": "fido2",
+ "version": "1.0.0",
+ "title": "مكتبة fido2 للغة APL",
+ "description": "مكتبة fido2 للغة APL. كلمات عربية للغة APL تلف حزمة fido2.",
+ "entry": "fido2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fido2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fido2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fido2"
 }
